@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "simple-fried-eggs",
+	"version": "${version}",
+	"name": "Simple Fried Eggs",
+	"description": "Simple Fried Eggs is an extremely simple mod that adds fried eggs! All you have to do is smelt an egg in a furnace or a smoker, or simply place an egg on a campfire! The fried egg is obviously edible and will fill 2 1/2 hunger bars.",
+	"authors": [
+		"TJmc"
+	],
+	"contact": {
+		"homepage": "https://tjmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/simple-fried-eggs/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tjmc.simplefriedeggs.SimpleFriedEggs"
+		],
+		"fabric-datagen": [
+			"net.tjmc.simplefriedeggs.SimpleFriedEggsDataGenerator"
+		],
+		"client": [
+			"net.tjmc.simplefriedeggs.SimpleFriedEggsClient"
+			]
+	},
+	"mixins": [
+		"simple-fried-eggs.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
