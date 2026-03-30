@@ -14,7 +14,7 @@ import net.tjmc.simplefriedeggs.SimpleFriedEggs;
 
 public class ModItems {
 
-    public static final Item FRIED_EGG = registerItem("fried_egg", new Item(new FabricItemSettings()));
+    public static final Item FRIED_EGG = registerItem("fried_egg", new Item(new FabricItemSettings().food(ModFoodComponents.FRIED_EGG)));
 
     private static void addItemsToIngredientTabItemGroup(FabricItemGroupEntries entries) {
         entries.add(FRIED_EGG);
